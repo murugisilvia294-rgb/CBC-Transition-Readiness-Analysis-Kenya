@@ -149,42 +149,31 @@ By integrating Power BI dashboards with Python-based analysis, education stakeho
 # Repository Structure
 
 ```
-CBC-Transition-Readiness-Analysis/
+CBC-Transition-Readiness-Analysis-Kenya/
 │
-├── data/
-│   ├── raw-data/
-│   └── processed-data/
-│
-├── dashboards/
-│   └── Power BI Files
-│
-├── python/
-│   └── Analysis Notebooks
-│
-├── reports/
-│   └── Executive Summary
-│
-├── images/
-│   └── Dashboard Screenshots
-│
-├── documentation/
-│
+├── CSVs/                       # County dataset, coordinates, high-risk counties
+├── Excel Analysis/             # Google Sheets pivots and charts
+├── Python(Colab) Analysis/     # Notebook chart outputs
+├── Power Bi Analysis/          # Dashboard screenshots
+├── Executive Summary/          # Summary report (DOCX / PDF)
+├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
 ---
 
+# Data Source & Limitations
+
+- **Source:** _TODO before merging — name where the FLANA scores, teacher shortage and digital access ratings came from (e.g. KNEC / Ministry of Education reports), with links._
+- **Coverage:** 46 of Kenya's 47 counties — Nairobi is not in the dataset.
+- **Key finding:** ASAL counties average a FLANA (foundational literacy and numeracy) score of 56.2% vs 66.4% for non-ASAL counties — a gap of roughly ten points.
+- **Risk score:** `Risk_Score` (0 / 25 / 55 / 90) is a tier label based on teacher shortage level and ASAL status, not a statistical model. Teacher shortage, digital access and ASAL status move together in this dataset, so their separate effects can't be untangled.
+
+---
+
 # Dashboard Preview
 <img width="790" height="590" alt="FLANA Distribution_ ASAL VS Non_ASAL Counties" src="https://github.com/user-attachments/assets/58a8efac-7e8f-4844-a775-9a98345e7657" />
-
-
-Recommended screenshots:
-
-- Executive Dashboard
-- County Readiness Dashboard
-- Geographic Map
-- Infrastructure Dashboard
-- Teacher Availability Dashboard
 
 ---
 
@@ -202,6 +191,6 @@ Future iterations of this project may include:
 
 # About This Portfolio
 
-This repository is part of my Business Intelligence portfolio, where I apply Power BI, SQL, Python, and Microsoft Excel to transform raw data into actionable insights that support strategic decision-making across business, operations, sustainability, education, and public policy.
+This repository is part of my Business Intelligence portfolio, where I apply Power BI, Python and Microsoft Excel to transform raw data into actionable insights that support strategic decision-making across business, operations, sustainability, education, and public policy.
 
 My goal is to bridge the gap between data and decision-making by building analytical solutions that create measurable business value.
